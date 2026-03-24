@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Valse</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Valse</h1>
+  <button id="adminBtn">Админ</button>
+</header>
+
+<!-- Модальное окно логина администратора -->
+<div id="loginWindow" class="modal">
+  <div class="modal-content">
+    <h3>Вход администратора</h3>
+    <input id="loginInput" type="text" placeholder="Логин">
+    <input id="passInput" type="password" placeholder="Пароль">
+    <button id="loginBtn">Войти</button>
+  </div>
+</div>
+
+<!-- Панель администратора -->
+<div id="adminPanel" class="modal">
+  <div class="modal-content">
+    <h2>Добавить игру</h2>
+    <input type="text" id="gameName" placeholder="Название игры">
+    <input type="file" id="gameImage" accept="image/*">
+    <input type="file" id="gameZip" accept=".zip">
+    <textarea id="gameDesc" placeholder="Описание"></textarea>
+    <button id="addGameBtn">Добавить игру</button>
+
+    <h3>Чат с пользователем</h3>
+    <div id="adminChat"></div>
+    <input type="text" id="adminChatInput" placeholder="Написать сообщение...">
+    <button id="sendAdminBtn">Отправить</button>
+    <button id="approveBtn">Одобрить скачивание</button>
+  </div>
+</div>
+
+<!-- Секции игр -->
+<section>
+  <h2>Популярные</h2>
+  <div class="game-grid" id="popularGames"></div>
+</section>
+
+<section>
+  <h2>Новинки</h2>
+  <div class="game-grid" id="newGames"></div>
+</section>
+
+<section>
+  <h2>Рекомендуем</h2>
+  <div class="game-grid" id="recommendedGames"></div>
+</section>
+
+<!-- Чат для пользователя -->
+<div id="chatWindow">
+  <h4>Чат с админом</h4>
+  <div id="chatMessages"></div>
+  <input id="chatInput" placeholder="Написать..." />
+  <button id="sendBtn">Отправить</button>
+  <button id="downloadBtn">Скачать игру</button>
+</div>
+
+<script src="script.js"></script>
+<script src="chat.js"></script>
+</body>
+</html>
